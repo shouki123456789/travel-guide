@@ -1,0 +1,217 @@
+*{
+  margin: 0px;
+}
+.main1 {
+  background-image: url('https://www.westfordonline.com/wp-content/uploads/2024/02/ist-1024x684.jpeg');
+  background-repeat: no-repeat;
+  background-position: center;   /* centers the image */
+  background-size: cover;  
+  width:100%;
+  height: 700px;
+
+            
+         }
+.menu-content{
+    padding-top: 200px;
+    padding-right:200px;
+    text-align: end;
+    line-height: 5rem;
+    font-size: 70px;
+    color: white;
+    padding-bottom: 20px;
+
+}
+
+.menu-cursive{
+     font-family: "Playwrite CA", cursive;
+}
+.honeymoonPart{
+  padding-top: 120px;
+
+}
+.row-honeymoon{
+  margin: auto;
+  max-width: 1200px;
+}
+.honeymoon-card{
+     margin: auto;
+}
+.card-text{
+  font-size: 10px;
+
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+.honeymoon-card:hover {
+  border:solid;
+}
+.Packages:hover {
+  background-color:red;
+}
+.kerala-festiv{
+  background-color: rgb(246, 243, 243);
+  padding-bottom: 50px;
+}
+
+.text-with-border {
+  color: blue; /* Sets the font color to blue */
+  font-size: 25px;
+  /*-webkit-text-stroke-width: 0px; Sets the border thickness to 1px */
+  -webkit-text-stroke-color: white; /* Sets the border color to white */
+  /* For better cross-browser compatibility, you might also consider a text-shadow fallback */
+  text-shadow: 1px 1px 0 white, -1px -1px 0 white, 1px -1px 0 white, -1px 1px 0 white;
+}
+.carousel-inner{
+  padding-left: 15px;
+  padding-right: 15px;
+}
+#carousalpara{
+  color: white; /* Sets the font color to blue */
+  font-weight: 600;
+  font-size: 20px;
+}
+#moreDetails{
+  border-radius: 10px;
+  padding: 10px;
+  border:none;
+  background-color: rgb(107, 185, 249);
+  font-weight: 600;
+}
+.gallery{
+  display: flex;
+  flex-wrap: wrap;
+  
+  
+}
+.column{
+  flex: 50%;
+  max-width: 20%;
+  padding: 0 4px;
+  
+}
+.gallery-img{
+   margin-top: 20px;
+  width: 100%;
+ 
+}
+.vdo-gallery{
+  max-width: 900px;
+  margin:auto;
+}
+.card-2{
+ height: 200px;
+ width:200px;
+
+}
+
+.card-img2{
+  width:100%;
+  height: 160px;
+}
+.north-row {
+  padding-left: 15px;   /* default Bootstrap gutter */
+  padding-right: 15px;
+  max-width: 900px;    /* limit row width */
+  margin: auto;         /* center it */
+}
+.north-card{
+  position: relative;
+  width: 100%;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+  background-color: #008CBA;
+}
+.north-card:hover .overlay {
+  opacity: 1;
+}
+.text {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.premium-row{
+   padding-left: 15px;   /* default Bootstrap gutter */
+  padding-right: 15px;
+  max-width: 800px;    /* limit row width */
+  margin: auto;
+
+}
+.card-3{
+   height: 250px;
+   width:180px;
+   border-radius: 50px;
+   margin:auto
+}
+
+.customerPart{
+  font-family: "Playwrite CA", cursive;
+  font-weight: 900;
+}
+.customer-row{
+   padding-left: 15px;   /* default Bootstrap gutter */
+  padding-right: 15px;
+  max-width: 1000px;    /* limit row width */
+  margin: auto;
+}
+.checked {
+  color: orange;
+}
+.card-4{
+ height: 250px;
+   width:300px;
+   margin:auto;
+   border: none;
+}
+/* Style the footer */
+footer {
+  background-color: #030545;
+  color: white;
+  margin:auto;
+
+}
+.footer-row{
+  padding-top: 20px;
+  margin: auto;
+  padding-left: 60px;
+}
+
+#about{
+  font-size: 15px;
+}
+.footerImg{
+  width:35%;
+  padding:5%;
+}
+@media screen and (max-width: 750px) {
+  .menu-content{
+     font-size: 50px;
+     margin-left: 20px;
+  }
+  .enquiry{
+    margin-right: 200px;
+  }
+  .card1{
+    margin-top: 500px;
+    padding-left:200px;
+  }
+ .north-row{
+padding-left: 120px;
+
+}}
